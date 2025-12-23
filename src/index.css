@@ -1,0 +1,19 @@
+.color{
+ background-color:rgb(59, 92, 81) ; 
+}
+.btn-home{
+  background: orange;
+  border: 1px solid white;
+  border-radius: 30px;
+  color: black;
+  width: 100px;
+  height: 40px;
+}
+.btn1-home{
+  background: none;
+  border: 1px solid white;
+  border-radius: 30px;
+  color: white;
+  width: 100px;
+  height: 40px;
+}
